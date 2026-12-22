@@ -70,6 +70,21 @@
   transform: translate(-50%, -50%) scale(1.08);
 }
 
+/* Our own clips: a round orange play button instead of the YouTube logo. */
+.video--own .video__play {
+  width: clamp(52px, 7vw, 72px);
+  aspect-ratio: 1;
+  padding-left: 0.12em;
+  border-radius: 50%;
+  background: var(--orange);
+  font-size: clamp(20px, 2.6vw, 28px);
+  color: #fff;
+}
+
+.video--own:hover .video__play {
+  background: var(--orange-dark);
+}
+
 .video__note {
   position: absolute;
   right: 12px;

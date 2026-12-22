@@ -10,19 +10,37 @@ function embedUrl({ youtubeId, vimeoId }) {
   return null
 }
 
-// YouTube/Vimeo player that only loads the iframe once it's clicked, so a
-// page with dozens of videos stays fast. Without an ID it shows a placeholder.
+// YouTube/Vimeo player, or one of our own clips, that only loads once it's
+// clicked, so a page with dozens of videos stays fast. Without a video it
+// shows a placeholder.
 export default function VideoEmbed({ video }) {
   const { t } = useLanguage()
   const [playing, setPlaying] = useState(false)
-  const src = embedUrl(video)
+  const embed = embedUrl(video)
+  const playable = Boolean(video.src || embed)
 
-  if (playing && src) {
+  if (playing && video.src) {
+    return (
+      <div className="video">
+        <video
+          className="video__frame"
+          src={video.src}
+          poster={video.poster}
+          aria-label={video.title}
+          controls
+          autoPlay
+          playsInline
+        />
+      </div>
+    )
+  }
+
+  if (playing && embed) {
     return (
       <div className="video">
         <iframe
           className="video__frame"
-          src={src}
+          src={embed}
           title={video.title}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
@@ -38,17 +56,17 @@ export default function VideoEmbed({ video }) {
   return (
     <button
       type="button"
-      className={`video video--cover ${thumb ? '' : 'video--placeholder'}`}
+      className={`video video--cover ${thumb ? '' : 'video--placeholder'} ${video.src ? 'video--own' : ''}`}
       onClick={() => setPlaying(true)}
-      disabled={!src}
-      aria-label={src ? `${t(ui.play)}: ${video.title}` : `${video.title} (${t(ui.videoPending)})`}
+      disabled={!playable}
+      aria-label={playable ? `${t(ui.play)}: ${video.title}` : `${video.title} (${t(ui.videoPending)})`}
     >
       {thumb && <img className="video__thumb" src={thumb} alt="" loading="lazy" />}
       <span className="video__title">{video.title}</span>
       <span className="video__play" aria-hidden="true">
-        {video.vimeoId ? <FaPlay /> : <FaYoutube />}
+        {video.vimeoId || video.src ? <FaPlay /> : <FaYoutube />}
       </span>
-      {!src && <span className="video__note">{t(ui.videoPending)}</span>}
+      {!playable && <span className="video__note">{t(ui.videoPending)}</span>}
     </button>
   )
 }

@@ -6,8 +6,16 @@
 // show a placeholder. Titles are the names of the videos on YouTube, so
 // they aren't translated, but they're written in normal letters, not all
 // capitals, like the rest of the site.
+//
+// Short clips that aren't on YouTube are hosted with the site: the .mp4 goes
+// in src/assets/videos and a still frame for its cover in
+// src/assets/images/videos.
+
+import { image } from './images'
+import climbingNightGroupFile from '../assets/videos/climbing-night-group.mp4'
 
 const video = (title, youtubeId = null) => ({ title, youtubeId })
+const clip = (title, src, poster) => ({ title, src, poster })
 
 export const videos = {
   // Mountaineering and hiking
@@ -29,6 +37,11 @@ export const videos = {
   ourayIcePark: video('Ouray Ice Park- Ice Climbing', 'dj-DhHRcIGk'),
   ourayIcePark2025: video('Ouray Ice Park- Ice Climbing -February -23-2025', 'Xx1-LYQLdcI'),
   climbingNight: video('Noche De Escalada-Indoor Rock Climbing', 'rW0jV8HxCeY'),
+  climbingNightGroup: clip(
+    'Noche de escalada en Edgeworks',
+    climbingNightGroupFile,
+    image('videos/climbing-night-group'),
+  ),
 
   // Little Hikers
   seattleAquarium: video('Seattle Acuario-October _18-2026', '_r9tvT_iTR0'),

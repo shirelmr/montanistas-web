@@ -135,6 +135,11 @@ the link, e.g. `https://www.youtube.com/watch?v=abc123XYZ` → `youtubeId: 'abc1
 video works on every page that shows it.
 Videos only load the player once they're clicked, so the page stays fast.
 
+A short clip that isn't on YouTube can be hosted with the site: put the `.mp4` in
+`src/assets/videos`, a still frame for its cover in `src/assets/images/videos` (made with
+`optimize_images.py`), and add it to `videos.js` with `clip(title, file, poster)`. Keep these
+clips short: every file is part of each deploy.
+
 ### Forms
 
 The contact and subscribe forms are sent to **Netlify Forms** by

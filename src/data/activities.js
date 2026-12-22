@@ -194,6 +194,10 @@ export const activities = [
         // Shown above the tabs: not tied to one gym.
         videos: [
           {
+            video: videos.climbingNightGroup,
+            caption: { es: 'Toda la comunidad en una noche de escalada', en: 'The whole community at a climbing night' },
+          },
+          {
             video: videos.climbingNight,
             caption: { es: 'Noche de escalada', en: 'Climbing night' },
           },
