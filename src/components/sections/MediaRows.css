@@ -14,6 +14,50 @@
   order: 2;
 }
 
+/* Photos fill the same 16:9 space as the videos in the other rows. */
+.media__photos {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: 8px;
+  aspect-ratio: 16 / 9;
+}
+
+/* Wide panoramas: one above the other instead of side by side. */
+.media__photos--stacked {
+  grid-auto-flow: row;
+  grid-auto-rows: 1fr;
+}
+
+/* Under a video: a strip as wide as the video, the size of two 16:9
+   photos side by side, or of one panorama. */
+.media__photos--under {
+  margin-top: 8px;
+  aspect-ratio: 32 / 9;
+}
+
+.media__photo {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #111;
+  cursor: zoom-in;
+}
+
+.media__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 0.4s;
+}
+
+.media__photo:hover img {
+  scale: 1.04;
+}
+
 .media__text {
   text-align: center;
 }

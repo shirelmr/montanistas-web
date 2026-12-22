@@ -7,7 +7,9 @@
 // - gallery:   a photo carousel, with an optional intro and videos under it
 // - locations: tabs to switch between places, each with its own photos and
 //              optional videos; section-wide videos go above the tabs
-// - videos:    a list of videos with a description beside each
+// - videos:    a list of videos with a description beside each; a row can
+//              show `photos` instead of a video (side by side, or
+//              `photoLayout: 'stacked'` for panoramas), or under its video
 // - peakChart, peakTimeline: the summits from peaks.js, on an elevation
 //              chart and on a timeline
 // Leave `heroImage` / `cardImage` as null to show a placeholder until there
@@ -17,6 +19,9 @@ import { gallery, image } from './images'
 import { videos } from './videos'
 
 const VIDEOS_HEADING = { es: 'Videos', en: 'Videos' }
+
+// Where to aim each photo (a CSS object-position) when a row crops it.
+const aim = (photos, ...at) => photos.map((photo, i) => ({ ...photo, at: at[i] }))
 
 // A Pequeños Senderistas outing tab, with the photos from its own folder.
 const outing = (name, folder) => ({
@@ -103,6 +108,8 @@ export const activities = [
               ],
             },
             video: videos.enchantments,
+            // Shown in a strip under the video.
+            photos: gallery('enchantments', { es: 'The Enchantments', en: 'The Enchantments' }),
           },
           {
             title: 'Granite Mountain Lookout',
@@ -127,6 +134,16 @@ export const activities = [
               en: ['Hiking Thunder Mountain', 'August 22, 2026'],
             },
             video: videos.thunderMountain,
+          },
+          // No date yet, so it goes after the dated hikes.
+          {
+            title: 'Franklin Falls',
+            text: {
+              es: ['Caminata en la nieve a la cascada de Franklin Falls, cerca de Snoqualmie Pass, WA'],
+              en: ['A snowy hike to Franklin Falls, near Snoqualmie Pass, WA'],
+            },
+            // Photos instead of a video, from src/assets/images/galleries/franklin-falls.
+            photos: gallery('franklin-falls', { es: 'Franklin Falls', en: 'Franklin Falls' }),
           },
         ],
       },
@@ -369,12 +386,30 @@ export const activities = [
             video: videos.pooPooPointBombCyclone,
           },
           {
+            title: { es: 'Limpieza en Poo Poo Point', en: 'Cleanup at Poo Poo Point' },
+            text: {
+              es: ['Despejamos el sendero de los árboles que cayeron sobre él'],
+              en: ['We cleared the trail of the trees that had fallen across it'],
+            },
+            // Photos instead of a video, from src/assets/images/galleries/poo-poo-point.
+            photos: gallery('poo-poo-point', { es: 'Limpieza en Poo Poo Point', en: 'Cleanup at Poo Poo Point' }),
+          },
+          {
             title: { es: 'Reforestación y servicio comunitario', en: 'Reforestation and community service' },
             text: {
               es: ['Celebramos nuestro 3er aniversario sirviendo a la comunidad'],
               en: ['We celebrated our 3rd anniversary by serving the community'],
             },
             video: videos.communityAnniversary,
+          },
+          {
+            title: { es: 'Encuentro comunitario', en: 'Community gathering' },
+            text: {
+              es: ['Representamos a Montañistas de Washington en un encuentro con la comunidad'],
+              en: ['We represented Montañistas de Washington at a community gathering'],
+            },
+            // Photos instead of a video, from src/assets/images/galleries/community-gathering.
+            photos: aim(gallery('community-gathering', { es: 'Encuentro comunitario', en: 'Community gathering' }), '50% 50%', '30% 50%'),
           },
         ],
       },
