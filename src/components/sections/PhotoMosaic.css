@@ -34,6 +34,27 @@
   grid-column: span 3;
 }
 
+/* When the photos run out in the middle of a band, the last ones stretch
+   across it so the mosaic doesn't end with a gap: one alone takes the whole
+   width, two of the three squares take half each. */
+@media (min-width: 701px) {
+  .mosaic__tile:last-child:nth-child(14n + 1),
+  .mosaic__tile:last-child:nth-child(14n + 3),
+  .mosaic__tile:last-child:nth-child(14n + 6),
+  .mosaic__tile:last-child:nth-child(14n + 8),
+  .mosaic__tile:last-child:nth-child(14n + 10),
+  .mosaic__tile:last-child:nth-child(14n + 13) {
+    grid-column: 1 / -1;
+  }
+
+  .mosaic__tile:nth-last-child(2):nth-child(14n + 3),
+  .mosaic__tile:last-child:nth-child(14n + 4),
+  .mosaic__tile:nth-last-child(2):nth-child(14n + 10),
+  .mosaic__tile:last-child:nth-child(14n + 11) {
+    grid-column: span 3;
+  }
+}
+
 .mosaic__more {
   display: block;
   margin: 32px auto 0;
@@ -85,5 +106,11 @@
   .mosaic__tile:nth-child(5n + 1) {
     grid-column: span 2;
     grid-row: span 2;
+  }
+
+  /* A small one left alone on its row takes the whole width. */
+  .mosaic__tile:last-child:nth-child(5n + 2),
+  .mosaic__tile:last-child:nth-child(5n + 4) {
+    grid-column: span 2;
   }
 }
