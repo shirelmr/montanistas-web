@@ -24,6 +24,7 @@ npm run preview   # serve the production build
 | `/pequenos-senderistas`  | Pequeños Senderistas                              |
 | `/comunidad`             | Comunidad (cleanups, tree planting, trail days)   |
 | `/en-los-medios`         | Fox report, interviews and events                 |
+| `/patrocinadores`        | Sponsors: logos and the events we shared          |
 | `/contacto`              | Contact form and emails                           |
 
 ## Hosting

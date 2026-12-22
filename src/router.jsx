@@ -10,6 +10,7 @@ import { activities } from './data/activities'
 import { peakPath, peaks } from './data/peaks'
 import { contactPage } from './data/common'
 import { mediaPage } from './data/media'
+import { sponsorsPage } from './data/sponsors'
 
 // Paths come from the data files, so a new activity in activities.js gets
 // its page automatically.
@@ -31,6 +32,10 @@ export const router = createBrowserRouter([
         element: <PeakPage key={peak.slug} peak={peak} />,
       })),
       { path: mediaPage.path, element: <MediaPage /> },
+      {
+        path: sponsorsPage.path,
+        element: <ActivityPage key="sponsors" activity={sponsorsPage} />,
+      },
       { path: contactPage.path, element: <ContactPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],

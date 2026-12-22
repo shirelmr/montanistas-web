@@ -5,6 +5,7 @@ import { useLanguage } from '../../i18n/LanguageContext'
 import { contact, footer, ui } from '../../data/common'
 import { activities } from '../../data/activities'
 import { mediaPage } from '../../data/media'
+import { sponsorsPage } from '../../data/sponsors'
 import './Footer.css'
 
 export default function Footer() {
@@ -29,6 +30,9 @@ export default function Footer() {
             ))}
             <li>
               <Link to={mediaPage.path}>{t(mediaPage.title)}</Link>
+            </li>
+            <li>
+              <Link to={sponsorsPage.path}>{t(sponsorsPage.title)}</Link>
             </li>
           </ul>
         </nav>
