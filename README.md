@@ -20,6 +20,7 @@ npm run preview   # serve the production build
 | `/alta-montana/<peak>`   | One page per summit (`rainier`, `shasta`…)        |
 | `/senderismo`            | Senderismo (day hikes, easy to intermediate)      |
 | `/escalada`              | Escalada (ice climbing, Edgeworks, belay courses) |
+| `/esqui-y-snowboard`     | Esquí y snowboard (The Summit at Snoqualmie)      |
 | `/pequenos-senderistas`  | Pequeños Senderistas                              |
 | `/comunidad`             | Comunidad (cleanups, tree planting, trail days)   |
 | `/en-los-medios`         | Fox report, interviews and events                 |

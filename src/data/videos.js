@@ -53,6 +53,9 @@ export const videos = {
     'Z2ywA9XCE3k',
   ),
 
+  // Ski and snowboard
+  skiSnowboardClass: video('Clase de Snowboard y Ski', '4aBfKxaPKQ8'),
+
   // Community
   breastCancerWalk: video('Caminata de concientizaciòn sobre el cancer de mama October 31-2026', 'uahcK9eb39o'),
   communityBikeRide: video('Comunidad en Bicicleta -@centroculturalmexicano -October-24-2026', '4eK49Bu5zAk'),

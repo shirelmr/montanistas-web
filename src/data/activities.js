@@ -231,6 +231,44 @@ export const activities = [
   },
 
   {
+    slug: 'esqui-y-snowboard',
+    // Short in the menu, like Montaña: the full name doesn't fit in one line at 1280px.
+    nav: { es: 'Esquí', en: 'Ski' },
+    title: { es: 'Esquí y snowboard', en: 'Ski & snowboard' },
+    summary: {
+      es: 'Días de nieve en las pistas, con esquís o con tabla.',
+      en: 'Snow days on the slopes, on skis or on a board.',
+    },
+    intro: {
+      es: 'Subimos a las pistas de las Cascadas a esquiar y a andar en snowboard. Grandes y chicos aprendemos juntos y nos animamos en la nieve.',
+      en: 'We head up to the Cascade slopes to ski and snowboard. Kids and grown-ups learn together and cheer each other on in the snow.',
+    },
+    // No people in the banner, so its text covers no faces.
+    heroImage: image('galleries/ski-snoqualmie/20-misty-peak'),
+    cardImage: image('galleries/ski-snoqualmie/02-two-with-a-snowboard'),
+    sections: [
+      {
+        type: 'gallery',
+        title: { es: 'En The Summit at Snoqualmie', en: 'At The Summit at Snoqualmie' },
+        intro: {
+          es: 'Días de esquí y snowboard en The Summit at Snoqualmie, en el paso de Snoqualmie: aprendemos juntos, de las primeras caídas a las primeras vueltas, con lluvia, con nieve o con sol.',
+          en: 'Ski and snowboard days at The Summit at Snoqualmie, on Snoqualmie Pass: we learn together, from the first falls to the first turns, rain, snow or sun.',
+        },
+        photos: gallery('ski-snoqualmie', {
+          es: 'Esquí y snowboard en Snoqualmie',
+          en: 'Skiing and snowboarding at Snoqualmie',
+        }),
+        videos: [
+          {
+            video: videos.skiSnowboardClass,
+            caption: { es: 'Clase de snowboard y esquí', en: 'Snowboard and ski class' },
+          },
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'pequenos-senderistas',
     nav: { es: 'Pequeños Senderistas', en: 'Little Hikers' },
     title: { es: 'Pequeños Senderistas', en: 'Little Hikers' },
