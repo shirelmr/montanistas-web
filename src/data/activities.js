@@ -334,6 +334,30 @@ export const activities = [
     cardImage: image('galleries/trips/03-group-with-flag'),
     sections: [
       {
+        type: 'gallery',
+        title: { es: 'Con Alex Honnold en Salt Lake City', en: 'With Alex Honnold in Salt Lake City' },
+        intro: {
+          es: 'Fuimos a la masterclass del escalador Alex Honnold en el TGA Travel, Gear & Adventure Show de Salt Lake City, Utah. Nos tomamos fotos con él y nos firmó nuestras camisetas. 23 de junio de 2026.',
+          en: 'We went to climber Alex Honnold’s masterclass at the TGA Travel, Gear & Adventure Show in Salt Lake City, Utah. We took photos with him and he signed our shirts. June 23, 2026.',
+        },
+        photos: gallery('alex-honnold', { es: 'Con Alex Honnold', en: 'With Alex Honnold' }),
+        videos: [
+          {
+            video: videos.alexHonnold,
+            caption: { es: 'Alex Honnold · Salt Lake City, Utah', en: 'Alex Honnold · Salt Lake City, Utah' },
+          },
+        ],
+      },
+      {
+        type: 'gallery',
+        title: { es: 'Con NAMI Eastside', en: 'With NAMI Eastside' },
+        intro: {
+          es: 'El 9 de octubre de 2026, en la gala del Día Mundial de la Salud Mental de NAMI Eastside, que celebraba sus 25 años, recibimos “An Invitation to Hike”: una contribución en memoria de Girish Joshi, para que más personas disfruten de la paz que él encontraba en las montañas. También estuvimos en la 5ta Velada Familias Latinas de NAMI Eastside y King County, un espacio para conectar, aprender y acompañarnos.',
+          en: 'On October 9, 2026, at the NAMI Eastside World Mental Health Day Gala, which celebrated its 25 years, we received “An Invitation to Hike”: a contribution in memory of Girish Joshi, so that more people can enjoy the peace he found in the mountains. We also joined the 5th Velada Familias Latinas by NAMI Eastside and King County, a space to connect, learn and support each other.',
+        },
+        photos: gallery('nami-eastside', { es: 'Con NAMI Eastside', en: 'With NAMI Eastside' }),
+      },
+      {
         type: 'videos',
         heading: { es: 'Trabajando para la comunidad', en: 'Working for the community' },
         items: [
@@ -410,6 +434,22 @@ export const activities = [
             },
             // Photos instead of a video, from src/assets/images/galleries/community-gathering.
             photos: aim(gallery('community-gathering', { es: 'Encuentro comunitario', en: 'Community gathering' }), '50% 50%', '30% 50%'),
+          },
+        ],
+      },
+      {
+        type: 'gallery',
+        title: { es: 'Explore the Outdoors Family Fair', en: 'Explore the Outdoors Family Fair' },
+        intro: {
+          es: 'Pusimos nuestra mesa en la feria familiar de Cascade PBS en Washington Hall, Seattle, para mostrar nuestro equipo y compartir con las familias que quieren explorar el aire libre. 1 de febrero de 2025.',
+          en: 'We set up our table at the Cascade PBS family fair at Washington Hall, Seattle, to show our gear and share with families who want to explore the outdoors. February 1, 2025.',
+        },
+        photos: gallery('family-fair', { es: 'Feria familiar', en: 'Family fair' }),
+        // The video is from the fair the year before.
+        videos: [
+          {
+            video: videos.familyFair,
+            caption: { es: 'Explore the Outdoors Family Fair · 2024', en: 'Explore the Outdoors Family Fair · 2024' },
           },
         ],
       },
