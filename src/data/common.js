@@ -30,7 +30,7 @@ export const ui = {
     en: "It couldn't be sent. Try again or write to one of our emails.",
   },
   botField: { es: 'No llenes este campo', en: "Don't fill this out" },
-  rightsReserved: { es: 'Todos los derechos reservados.', en: 'All Rights Reserved.' },
+  rightsReserved: { es: 'Todos los derechos reservados.', en: 'All rights reserved.' },
 }
 
 export const contactPage = {
@@ -80,14 +80,14 @@ export const socialLinks = [
 ]
 
 export const contact = {
-  heading: { es: 'Contáctanos', en: 'Contact Us' },
+  heading: { es: 'Contáctanos', en: 'Contact us' },
   intro: { es: '¡Escríbenos!', en: 'Drop us a line!' },
   fields: {
     name: { es: 'Nombre', en: 'Name' },
     email: { es: 'Email*', en: 'Email*' },
     message: { es: 'Mensaje', en: 'Message' },
   },
-  attachFiles: { es: 'Adjuntar archivos', en: 'Attach Files' },
+  attachFiles: { es: 'Adjuntar archivos', en: 'Attach files' },
   attachments: { es: 'Archivos adjuntos', en: 'Attachments' },
   // Netlify Forms takes up to 8 MB per message, text included.
   maxFiles: 3,

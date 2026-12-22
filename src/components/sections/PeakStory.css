@@ -63,8 +63,6 @@
   font-family: var(--font-display);
   font-size: 28px;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
   color: #141414;
 }
 
@@ -75,8 +73,6 @@
   background: linear-gradient(#141414, #141414) left bottom / 64px 1px no-repeat;
   font-family: ui-monospace, 'SF Mono', Menlo, monospace;
   font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: #666;
 }
 
@@ -91,8 +87,6 @@
   font-family: var(--font-display);
   font-size: 16px;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--orange-dark);
 }
 

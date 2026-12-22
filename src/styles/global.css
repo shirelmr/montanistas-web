@@ -84,7 +84,6 @@ textarea {
   font-size: clamp(28px, 4vw, 48px);
   line-height: 1.15;
   text-align: center;
-  text-transform: uppercase;
   color: var(--orange);
 }
 
@@ -107,8 +106,6 @@ textarea {
   font-family: var(--font-body);
   font-weight: 700;
   font-size: 14px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.2s;

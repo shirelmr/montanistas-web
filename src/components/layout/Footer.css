@@ -31,8 +31,6 @@
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 16px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .footer__list {

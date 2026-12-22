@@ -73,18 +73,16 @@
   list-style: none;
 }
 
-/* Small spaced capitals; the current page is underlined in orange. */
+/* Small regular letters; the current page is underlined in orange. */
 .site-header__link {
   position: relative;
   display: block;
   padding: 9px 13px;
   color: rgb(255 255 255 / 0.86);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.13em;
   text-decoration: none;
   text-shadow: 0 1px 8px rgb(0 0 0 / 0.75);
-  text-transform: uppercase;
   white-space: nowrap;
   transition: color 0.2s ease;
 }
@@ -105,13 +103,11 @@
   background: var(--orange);
 }
 
-/* Medium screens: regular letters take less room than spaced capitals. */
+/* Medium screens: slightly smaller letters and less room around each link. */
 @media (max-width: 1179px) {
   .site-header__link {
     padding: 8px;
     font-size: 13px;
-    letter-spacing: 0;
-    text-transform: none;
   }
 
   .site-header__link.active::after {

@@ -5,8 +5,8 @@ import { videos } from './videos'
 
 export const hero = {
   title: {
-    es: 'Descubre la Belleza al Aire Libre',
-    en: 'Discover the Beauty of the Outdoors',
+    es: 'Descubre la belleza al aire libre',
+    en: 'Discover the beauty of the outdoors',
   },
   subtitle: {
     es: 'Experimente la naturaleza como nunca antes con nuestro equipo de primera calidad y recorridos guiados.',
@@ -33,8 +33,8 @@ export const about = {
   eyebrow: { es: 'Una milla a la vez.', en: 'One mile at a time.' },
   title: 'Montañistas de Washington',
   lines: {
-    es: ['SOMOS DE LA COMUNIDAD Y PARA LA COMUNIDAD', 'Salga y respire aire fresco.'],
-    en: ['WE ARE OF THE COMMUNITY AND FOR THE COMMUNITY', 'Step outside and breathe in the fresh air.'],
+    es: ['Somos de la comunidad y para la comunidad.', 'Salga y respire aire fresco.'],
+    en: ['We are of the community and for the community.', 'Step outside and breathe in the fresh air.'],
   },
   description: {
     es: 'Somos un grupo de entusiastas de las actividades al aire libre con sede en el estado de Washington. Nos encanta explorar rutas de senderismo, montañas y espacios al aire libre no solo en Washington, sino en todo Estados Unidos. Únase a nosotros, ya sea en una caminata tranquila o una escalada desafiante.',
@@ -97,7 +97,7 @@ export const recent = {
 export const moments = {
   title: {
     es: 'Nuestros momentos favoritos en la naturaleza',
-    en: 'The Great Outdoors: Our Favorite Moments in Nature',
+    en: 'Our favorite moments in nature',
   },
   photos: gallery('outdoors', { es: 'Momento en la naturaleza', en: 'Moment in nature' }),
 }

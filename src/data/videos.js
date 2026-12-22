@@ -4,13 +4,14 @@
 // To connect a video, paste the ID from its link
 // (youtube.com/watch?v=THIS_PART) into `youtubeId`. Videos without an ID
 // show a placeholder. Titles are the names of the videos on YouTube, so
-// they aren't translated.
+// they aren't translated, but they're written in normal letters, not all
+// capitals, like the rest of the site.
 
 const video = (title, youtubeId = null) => ({ title, youtubeId })
 
 export const videos = {
   // Mountaineering and hiking
-  foxSummit: video('MONTAÑISTAS DE WASHINGTON SUMMITTING THE HIGHEST PEAK- #fox13', '63m9PjP6OiE'),
+  foxSummit: video('Montañistas de Washington summitting the highest peak - #fox13', '63m9PjP6OiE'),
   summitCrew: video('Mount Rainier Summit- July 5th-2026 | Montañistas De Washington', 'tr1iGc9_i5c'),
 
   // 2026 hikes
@@ -30,7 +31,7 @@ export const videos = {
 
   // Little Hikers
   seattleAquarium: video('Seattle Acuario-October _18-2026', '_r9tvT_iTR0'),
-  kidsEvents: video('PEQUEÑOS SENDERISTAS —EVENTOS', '-ABYYkkMzJo'),
+  kidsEvents: video('Pequeños Senderistas - Eventos', '-ABYYkkMzJo'),
   kidsDay: video('Pequeños Senderistas | Celebración del día del niño 4-28-2024', 'OPFYHGZ_hoY'),
   snoqualmieFalls: video('Pequeños Senderistas | Snoqualmie Falls 3-23-2024', '5OjU_aX_B90'),
   wenatcheeGathering: video(

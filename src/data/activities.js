@@ -28,7 +28,7 @@ export const activities = [
   {
     slug: 'alta-montana',
     nav: { es: 'Montaña', en: 'Mountains' },
-    title: { es: 'Alta Montaña', en: 'Mountaineering' },
+    title: { es: 'Alta montaña', en: 'Mountaineering' },
     summary: {
       es: 'Campamentos en la nieve y cumbres como el Monte Rainier.',
       en: 'Snow camping and summits like Mount Rainier.',
@@ -150,7 +150,7 @@ export const activities = [
     sections: [
       {
         type: 'gallery',
-        title: { es: 'Escalada en hielo en Ouray, Colorado', en: 'Ice Climbing in Ouray, Colorado' },
+        title: { es: 'Escalada en hielo en Ouray, Colorado', en: 'Ice climbing in Ouray, Colorado' },
         photos: gallery('ice-climbing', { es: 'Escalada en hielo', en: 'Ice climbing' }),
         videos: [
           {

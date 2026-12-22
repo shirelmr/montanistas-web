@@ -46,7 +46,7 @@ export default function Footer() {
       </div>
 
       <p className="footer__copy container">
-        Copyright © {new Date().getFullYear()} MONTAÑISTAS DE WASHINGTON - {t(ui.rightsReserved)}
+        Copyright © {new Date().getFullYear()} Montañistas de Washington - {t(ui.rightsReserved)}
       </p>
     </footer>
   )
