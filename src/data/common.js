@@ -22,6 +22,7 @@ export const ui = {
   next: { es: 'Siguiente', en: 'Next' },
   close: { es: 'Cerrar', en: 'Close' },
   morePhotos: { es: 'Ver más fotos', en: 'See more photos' },
+  photos: { es: 'fotos', en: 'photos' },
   play: { es: 'Reproducir', en: 'Play' },
   videoPending: { es: 'Video pendiente', en: 'Video coming soon' },
   sending: { es: 'Enviando…', en: 'Sending…' },

@@ -22,7 +22,7 @@ npm run preview   # serve the production build
 | `/escalada`              | Escalada (ice climbing, Edgeworks, belay courses) |
 | `/pequenos-senderistas`  | Pequeños Senderistas                              |
 | `/comunidad`             | Comunidad (cleanups, tree planting, trail days)   |
-| `/en-los-medios`         | Fox report and interviews                         |
+| `/en-los-medios`         | Fox report, interviews and events                 |
 | `/contacto`              | Contact form and emails                           |
 
 ## Hosting

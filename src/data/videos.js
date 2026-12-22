@@ -12,6 +12,7 @@ const video = (title, youtubeId = null) => ({ title, youtubeId })
 export const videos = {
   // Mountaineering and hiking
   foxSummit: video('Montañistas de Washington summitting the highest peak - #fox13', '63m9PjP6OiE'),
+  foxNextGeneration: video('Fox 13 News', '68vXiB_OQA8'),
   summitCrew: video('Mount Rainier Summit- July 5th-2026 | Montañistas De Washington', 'tr1iGc9_i5c'),
 
   // 2026 hikes
@@ -59,4 +60,8 @@ export const videos = {
     'MqO_cUFz0g0',
   ),
   sharedPeaks: video('Shared Peaks: The Climb, the Coffee, the Community', 'Uh4Zd3WCs44'),
+
+  // Events
+  alexHonnold: video('Alex Honnold Salt Lake City Utah-@alexhonnold9601', 'ZhIBXn8TVUA'),
+  familyFair: video('Explore The Outdoors Family Fair |  Cascade PBS Montañistas De Washington', 'sHCKhf7IxGI'),
 }

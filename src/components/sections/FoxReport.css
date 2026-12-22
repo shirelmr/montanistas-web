@@ -3,6 +3,10 @@
   margin-bottom: 16px;
 }
 
+.fox__report + .fox__report {
+  margin-top: 56px;
+}
+
 .fox__subtitle {
   max-width: 560px;
   margin: 0 auto 32px;
