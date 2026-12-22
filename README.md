@@ -19,6 +19,7 @@ npm run preview   # serve the production build
 | `/alta-montana`          | Alta Montaña: our summits on a chart and timeline |
 | `/alta-montana/<peak>`   | One page per summit (`rainier`, `shasta`…)        |
 | `/senderismo`            | Senderismo (day hikes, easy to intermediate)      |
+| `/excursiones`           | Excursiones (trips to national parks)             |
 | `/escalada`              | Escalada (ice climbing, Edgeworks, belay courses) |
 | `/esqui-y-snowboard`     | Esquí y snowboard (The Summit at Snoqualmie)      |
 | `/pequenos-senderistas`  | Pequeños Senderistas                              |

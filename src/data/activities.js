@@ -151,6 +151,81 @@ export const activities = [
   },
 
   {
+    slug: 'excursiones',
+    nav: { es: 'Excursiones', en: 'Trips' },
+    title: { es: 'Excursiones', en: 'Trips' },
+    summary: {
+      es: 'Viajes en grupo a parques nacionales y lugares por descubrir.',
+      en: 'Group trips to national parks and places to discover.',
+    },
+    intro: {
+      es: 'Salimos de Washington a conocer parques nacionales y paisajes nuevos, siempre en grupo.',
+      en: 'We leave Washington to discover national parks and new landscapes, always as a group.',
+    },
+    // The banner text sits on the left: the ice cave has no faces there.
+    heroImage: image('galleries/alaska/31-inside-the-ice-cave'),
+    cardImage: image('galleries/crater-lake/01-group-at-the-south-entrance'),
+    // One photo carousel per trip; each trip's photos go in
+    // src/assets/images/galleries/<trip>.
+    sections: [
+      {
+        type: 'gallery',
+        title: 'Crater Lake National Park',
+        intro: {
+          es: 'Crater Lake, el lago más profundo de Estados Unidos, descansa dentro del cráter de un antiguo volcán en el sur de Oregón. Llegamos entre bosques nevados, posamos con nuestra bandera en la entrada sur y caminamos sobre la nieve hasta el borde del cráter, desde donde vimos Wizard Island asomarse sobre el agua azul oscuro.',
+          en: 'Crater Lake, the deepest lake in the United States, rests inside the crater of an ancient volcano in southern Oregon. We arrived through snowy forests, posed with our flag at the south entrance and walked across the snow to the rim, where we watched Wizard Island rise from the deep blue water.',
+        },
+        photos: gallery('crater-lake', { es: 'Crater Lake', en: 'Crater Lake' }),
+      },
+      {
+        type: 'gallery',
+        title: 'Alaska',
+        intro: {
+          es: 'En Alaska recorrimos caminos nevados, llevamos nuestra bandera a Fairbanks y a North Pole, conocimos perros de trineo, brindamos con copas de hielo en un museo de hielo, nos relajamos en aguas termales, exploramos la cueva de hielo del glaciar Castner, caminamos con raquetas de nieve en el Parque Nacional Denali y vimos auroras boreales.',
+          en: 'In Alaska we traveled snowy roads, took our flag to Fairbanks and North Pole, met sled dogs, toasted with ice glasses at an ice museum, relaxed in hot springs, explored the Castner Glacier ice cave, snowshoed in Denali National Park and watched the northern lights.',
+        },
+        photos: gallery('alaska', { es: 'Alaska', en: 'Alaska' }),
+      },
+      {
+        type: 'gallery',
+        title: { es: 'Gran Cañón', en: 'Grand Canyon' },
+        intro: {
+          es: 'Recorrimos el borde del Gran Cañón, bajamos por sus senderos hasta el río Colorado y nos quedamos sin palabras frente a Horseshoe Bend. Un viaje para sentirnos pequeños ante uno de los paisajes más impresionantes del mundo.',
+          en: 'We walked the rim of the Grand Canyon, followed its trails down to the Colorado River and stood speechless above Horseshoe Bend. A trip that made us feel small in front of one of the most breathtaking landscapes in the world.',
+        },
+        photos: gallery('gran-canon', { es: 'Gran Cañón', en: 'Grand Canyon' }),
+      },
+      {
+        type: 'gallery',
+        title: 'Utah',
+        intro: {
+          es: 'En el Parque Nacional Arches manejamos entre enormes paredes de roca roja, nos tomamos fotos junto a Balanced Rock y contemplamos el famoso Delicate Arch. En Goblin Valley caminamos entre rocas con forma de duendes, encendidas de naranja por el sol. Utah parece de otro planeta.',
+          en: 'In Arches National Park we drove between towering red rock walls, posed next to Balanced Rock and gazed at the famous Delicate Arch. In Goblin Valley we wandered among goblin-shaped rocks glowing orange in the sun. Utah feels like another planet.',
+        },
+        photos: gallery('utah', { es: 'Utah', en: 'Utah' }),
+      },
+      {
+        type: 'gallery',
+        title: 'Yosemite',
+        intro: {
+          es: 'En Yosemite posamos con nuestra bandera en la entrada del parque y nos asomamos a Tunnel View, donde El Capitán, Half Dome y Bridalveil Fall aparecían entre las nubes. Caminamos hasta el pie de las cataratas de Yosemite, que caían con toda su fuerza, y paseamos junto al agua entre paredes de granito. Al día siguiente nos tocó ponerle cadenas a la van en plena nevada, y terminamos el viaje en la costa, trepando rocas frente al mar.',
+          en: 'In Yosemite we posed with our flag at the park entrance and stopped at Tunnel View, where El Capitan, Half Dome and Bridalveil Fall appeared through the clouds. We walked to the foot of Yosemite Falls, roaring at full strength, and strolled by the water between granite walls. The next day we put chains on the van in the middle of a snowfall, and we ended the trip on the coast, scrambling up rocks by the sea.',
+        },
+        photos: gallery('yosemite', { es: 'Yosemite', en: 'Yosemite' }),
+      },
+      {
+        type: 'gallery',
+        title: 'San Francisco',
+        intro: {
+          es: 'En San Francisco empezamos el día frente al Golden Gate, que se asomaba entre la neblina mientras posábamos junto a la bahía. Después hicimos fila para subirnos a los famosos tranvías de cable y viajamos colgados de los costados, como se debe, subiendo y bajando por sus calles empinadas. Un paseo lleno de risas por una de las ciudades más bonitas de la costa oeste.',
+          en: "In San Francisco we started the day in front of the Golden Gate Bridge, peeking through the fog while we posed by the bay. Then we lined up to ride the famous cable cars and hung off the sides, the way it's meant to be done, rolling up and down the steep streets. A day full of laughs in one of the most beautiful cities on the West Coast.",
+        },
+        photos: gallery('san-francisco', { es: 'San Francisco', en: 'San Francisco' }),
+      },
+    ],
+  },
+
+  {
     slug: 'escalada',
     nav: { es: 'Escalada', en: 'Climbing' },
     title: { es: 'Escalada', en: 'Climbing' },
