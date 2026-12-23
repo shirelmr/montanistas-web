@@ -16,11 +16,12 @@ Example, adding a photo to the trips gallery:
     python3 scripts/optimize_images.py ~/Desktop/media/IMG_1234.HEIC \\
         src/assets/images/galleries/trips/21-summit-sunrise.webp --thumb
 
-Needs Pillow (pip install Pillow). HEIC files are decoded with macOS's
-built-in `sips` tool, so they must be converted on a Mac.
+Needs Pillow (pip install -r scripts/requirements.txt). HEIC files are decoded
+with macOS's built-in `sips` tool, or with pillow-heif anywhere else.
 """
 
 import argparse
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -33,20 +34,26 @@ THUMB_SIZE = 320
 
 
 def open_image(path: Path) -> Image.Image:
-    if path.suffix.lower() in {'.heic', '.heif'}:
+    if path.suffix.lower() not in {'.heic', '.heif'}:
+        return Image.open(path)
+
+    if shutil.which('sips'):
         with tempfile.TemporaryDirectory() as tmp:
             jpeg = Path(tmp) / 'converted.jpg'
-            try:
-                subprocess.run(
-                    ['sips', '-s', 'format', 'jpeg', str(path), '--out', str(jpeg)],
-                    check=True,
-                    capture_output=True,
-                )
-            except FileNotFoundError:
-                sys.exit('HEIC photos need macOS (sips). Convert them to JPG first.')
+            subprocess.run(
+                ['sips', '-s', 'format', 'jpeg', str(path), '--out', str(jpeg)],
+                check=True,
+                capture_output=True,
+            )
             image = Image.open(jpeg)
             image.load()
             return image
+
+    try:
+        from pillow_heif import register_heif_opener
+    except ImportError:
+        sys.exit('HEIC photos need pillow-heif here: pip install -r scripts/requirements.txt')
+    register_heif_opener()
     return Image.open(path)
 
 

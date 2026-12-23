@@ -46,6 +46,8 @@ stops working.
 public/                     files served as-is (favicon, form list for Netlify)
 scripts/
   optimize_images.py        prepares photos for the web (see "Adding photos")
+  find_repeats.py           finds photos that are already on the site
+  requirements.txt          what the scripts need
 src/
   assets/images/
     brand/                  logo
@@ -119,14 +121,21 @@ they were taken, so always add them through the script, which resizes them, conv
 WebP, strips that metadata, and makes the thumbnail:
 
 ```bash
-pip install Pillow   # once
+pip install -r scripts/requirements.txt   # once
 python3 scripts/optimize_images.py ~/Desktop/media/IMG_1234.HEIC \
     src/assets/images/galleries/little-hikers/01-trail-day.webp --thumb
 ```
 
 Name files `NN-short-description.webp` (lowercase, dashes), or `NN-` plus the phone's photo number
 for big batches, so the order is easy to control.
-HEIC photos from an iPhone need a Mac to convert. Original photos are not kept in the repo.
+HEIC photos from an iPhone work too. Original photos are not kept in the repo.
+
+Before adding a batch, check for repeats. This lists the new photos that look like one on the site
+or like each other, and the ones taken seconds apart, so you can decide which to leave out:
+
+```bash
+python3 scripts/find_repeats.py ~/Desktop/media
+```
 
 Banner and card photos are picked in the data files with `image('galleries/trips/16-summit-team')`
 (the path inside `src/assets/images`, without `.webp`). For the home banner, use `--max-size 2400`.
