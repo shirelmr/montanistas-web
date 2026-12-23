@@ -14,6 +14,8 @@ shots, but not the same pose from another angle: for those, look at the pairs
 taken seconds apart, and at the whole batch.
 """
 
+from __future__ import annotations
+
 import argparse
 import sys
 from datetime import datetime
