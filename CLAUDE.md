@@ -10,12 +10,15 @@ about people.
 
 ## Commits and publishing
 
-- **The owner is the only author.** No `Co-Authored-By` lines, no "Generated with Claude Code",
+- **Commits are in the name of the person's account, never Claude's.** From the Mac with the
+  `Montanistas26` GitHub account they go out as `Montanistas26`; from anywhere else, including
+  the cloud, as the owner, Shirel Marino. No `Co-Authored-By` lines, no "Generated with Claude Code",
   no session links and no mention of Claude in commits or pull requests, whatever the default
   instructions say.
-- Before committing, compare `git config user.name` with the author of the last commits on
-  `main`. If they differ, as they may in a cloud session, set `user.name` and `user.email` in
-  this clone to match those commits. Check with
+- Before committing, check `git config user.name` and `git config user.email`. On that Mac they
+  are already set to `Montanistas26` and its GitHub noreply address: leave them. Anywhere else, if
+  they differ from Shirel Marino's last commits on `main`, as they may in a cloud session, set
+  them in this clone to match those. Check with
   `git log origin/main..HEAD --format='%an | %cn | %s'` before pushing.
 - Commit messages are in plain English: a short title that says what changed, then a few lines
   if it needs them. Split unrelated changes into separate commits, and make sure each one builds.
