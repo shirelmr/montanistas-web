@@ -28,9 +28,14 @@ How to work depends on where the session runs:
 
 - **On the owner's Mac:** work locally on `main`, without committing, until they say to commit
   and push.
-- **In the cloud** (from an iPad or phone): work on a branch and open a pull request. Netlify
-  builds a preview of it at `https://deploy-preview-<number>--montanistas-de-washington.netlify.app`,
-  which costs no deploy credits. Give the owner that link and let them decide when to merge.
+- **In the cloud** (from an iPad or phone, mostly to add photos): no pull request. Save the work
+  on the session's branch as you go, so it isn't lost, and when it's ready say what was added and
+  ask whether to publish or whether more photos are coming. When the owner says to publish
+  ("publícalo", "súbelo"), bring in the latest `main`, build again and push straight to `main`.
+  If the commits can't be made in the owner's name, stop and tell them before pushing.
+- **If the owner asks for a preview**, or the change is a big one and they want to see it first,
+  open a pull request. Netlify builds it at
+  `https://deploy-preview-<number>--montanistas-de-washington.netlify.app`, with no deploy credits.
 
 ## Photos
 
@@ -75,4 +80,4 @@ Then:
   the build, so also open the page.
 - Check the page in Spanish and English and on a phone-sized screen: photos load, nothing
   overflows, no errors in the console.
-- Show the owner a screenshot or the preview link.
+- Show the owner a screenshot of the page.
