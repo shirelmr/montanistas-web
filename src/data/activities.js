@@ -147,6 +147,16 @@ export const activities = [
           },
         ],
       },
+      // Photos from any hike, from src/assets/images/galleries/hiking.
+      {
+        type: 'gallery',
+        title: { es: 'Fotos de nuestras caminatas', en: 'Photos from our hikes' },
+        intro: {
+          es: 'Algunos de los momentos que nos llevamos de los senderos.',
+          en: 'Some of the moments we brought home from the trails.',
+        },
+        photos: gallery('hiking', { es: 'Caminata', en: 'Hike' }),
+      },
     ],
   },
 

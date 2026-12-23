@@ -107,6 +107,7 @@ file name:
 | -------------------- | ------------------------------------------ |
 | `outdoors`           | Nuestros momentos favoritos (home)         |
 | `trips`              | Banners and cards (Montaña, Senderismo…)   |
+| `hiking`             | Fotos de nuestras caminatas (Senderismo)   |
 | `peak-<slug>`        | That summit's page, e.g. `peak-rainier`    |
 | `ice-climbing`       | Escalada en hielo en Ouray (Escalada)      |
 | `edgeworks-seattle`  | Edgeworks, Seattle tab (Escalada)          |
